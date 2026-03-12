@@ -107,12 +107,7 @@ Key steps include:
 
 ---
 
-# 📈 Results
 
-| Analysis Type       | Accuracy  |
-| ------------------- | --------- |
-| Individual Chapters | **84%**   |
-| Entire Chapters     | **66.7%** |
 
 ### Key Observations
 
